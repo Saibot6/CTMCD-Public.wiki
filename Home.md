@@ -6,7 +6,7 @@ Voor alle informatie over alle pagina's, navigeer hieronder naar alle deel pagin
 * [Ingevoerde trainingen](https://github.com/Saibot6/CTMCD-Public/wiki/Ingevoerde-training)
 * [Afgeronde trainingen zoeken](https://github.com/Saibot6/CTMCD-Public/wiki/Afgeronde-trainingen-zoeken)
 * [Nieuwe training invoeren](https://github.com/Saibot6/CTMCD-Public/wiki/Nieuwe-training-invoeren)
-* Training bekijken
+* [Training bekijken](https://github.com/Saibot6/CTMCD-Public/wiki/Training-bekijken)
 * Account
 * Dashboard
 
