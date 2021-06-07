@@ -1,0 +1,17 @@
+# CTMCD Wiki
+Voor alle informatie over alle pagina's, navigeer hieronder naar alle deel pagina's. Op deze pagina's is informatie te vinden over onderdelen of functies binnen CTMCD.
+
+## Basis
+* Planning
+* Ingevoerde trainingen
+* Afgeronde trainingen zoeken
+* Nieuwe training invoeren
+* Account
+* Dashboard
+
+## (Store)manager
+* Functies & omschrijving
+* Beheer gebruikers
+* Beheer SOC's
+* Logs
+* Statistieken
