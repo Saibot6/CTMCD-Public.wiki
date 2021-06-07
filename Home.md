@@ -3,7 +3,7 @@ Voor alle informatie over alle pagina's, navigeer hieronder naar alle deel pagin
 
 ## Basis
 * [Planning](https://github.com/Saibot6/CTMCD-Public/wiki/Planning)
-* Ingevoerde trainingen
+* [Ingevoerde trainingen](https://github.com/Saibot6/CTMCD-Public/wiki/Ingevoerde-training)
 * Afgeronde trainingen zoeken
 * Nieuwe training invoeren
 * Account
