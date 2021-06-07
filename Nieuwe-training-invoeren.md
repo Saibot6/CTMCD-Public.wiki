@@ -1,0 +1,3 @@
+# Nieuwe training invoeren
+Op deze pagina is een formulier aangebracht welke ingevuld kan worden om een nieuwe training te registeren. Dit formulier kan ook deels ingevuld zijn doordat er bijvoorbeeld gegevens bekend zijn vanuit de planning. Maar ook kan deze pagina de eerder ingevoerde data weergeven om dit aan te passen bij een foutje.  
+Het formulier moet volledig worden ingevoerd. Mocht er een opmerking/tip/top niet van toepassing zijn, kan kan dit worden ingevoerd met bijvoorbeeld een punt of streepje. Ook moet er bij het behaalde percentage veld een getal ingevoerd worden. Hier kan geen letter of percentage teken aan worden toegevoegd.
